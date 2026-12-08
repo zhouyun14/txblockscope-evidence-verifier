@@ -1,0 +1,202 @@
+{
+  "version": "1.0.0",
+  "evm_targets": [
+    {
+      "id": "ethereum-usdt",
+      "name": "Tether USDT (Ethereum Legacy)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum Mainnet Bytecode (Anvil)",
+      "paradigm": "unidirectional_blacklist",
+      "mainnet_address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "source_file": "corpus/mainnet_verified/ethereum_usdt.sol",
+      "deployment_kind": "verified_usdt_artifact",
+      "freeze_fn": "addBlackList",
+      "unfreeze_fn": "removeBlackList",
+      "remediation_fn": "destroyBlackFunds"
+    },
+    {
+      "id": "circle-usdc-v2",
+      "name": "Circle USDC (FiatTokenV2_2)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum Mainnet Bytecode (Anvil)",
+      "paradigm": "bidirectional_blacklist",
+      "mainnet_address": "0xA0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "source_file": "corpus/mainnet_verified/circle_usdc_v2_2.sol",
+      "deployment_kind": "verified_circle_artifact",
+      "freeze_fn": "blacklist",
+      "unfreeze_fn": "unBlacklist",
+      "remediation_fn": null
+    },
+    {
+      "id": "paypal-pyusd",
+      "name": "PayPal USD (PYUSD / Paxos V2)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24 + Mainnet Source)",
+      "paradigm": "bidirectional_blacklist_wipe",
+      "mainnet_address": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+      "source_file": "corpus/mainnet_verified/pyusd_proxy.sol",
+      "fallback_source_file": "corpus/contracts/BenchmarkTokens.sol",
+      "contract_name": "PaxosStylePYUSD",
+      "deployment_kind": "compiled_benchmark",
+      "freeze_fn": "freeze",
+      "unfreeze_fn": "unfreeze",
+      "remediation_fn": "wipeFrozenAddress"
+    },
+    {
+      "id": "paxos-paxg",
+      "name": "Pax Gold RWA (PAXG Fee+Freeze)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24 + Mainnet Source)",
+      "paradigm": "bidirectional_blacklist_wipe",
+      "mainnet_address": "0x45804880De22913dAFE09f4980848ECE6EcbAf78",
+      "source_file": "corpus/mainnet_verified/paxg_proxy.sol",
+      "fallback_source_file": "corpus/contracts/BenchmarkTokens.sol",
+      "contract_name": "PaxGoldStyleRWA",
+      "deployment_kind": "compiled_benchmark",
+      "freeze_fn": "freeze",
+      "unfreeze_fn": "unfreeze",
+      "remediation_fn": "wipeFrozenAddress"
+    },
+    {
+      "id": "erc3643-trex",
+      "name": "Tokeny ERC-3643 (T-REX 4.1.6 + ONCHAINID)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM Official Suite (Anvil)",
+      "paradigm": "whitelist_registry",
+      "mainnet_address": null,
+      "source_file": "../TrexSanctionsModule.sol",
+      "deployment_kind": "official_trex_suite",
+      "freeze_fn": "setAddressFrozen",
+      "unfreeze_fn": "setAddressFrozen",
+      "remediation_fn": "forcedTransfer"
+    },
+    {
+      "id": "course-chkd",
+      "name": "Course HKD (Freshness-Gated ERC-20)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24)",
+      "paradigm": "recipient_blacklist_freshness",
+      "mainnet_address": null,
+      "source_file": "../Experiment.sol",
+      "contract_name": "CourseToken",
+      "deployment_kind": "compiled_course_chkd",
+      "freeze_fn": "addBlocked",
+      "unfreeze_fn": null,
+      "remediation_fn": null
+    },
+    {
+      "id": "contract-guard-usd",
+      "name": "Contract-Guarded USD (cgUSD)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24)",
+      "paradigm": "hook_guarded_whitelist_contracts",
+      "mainnet_address": null,
+      "source_file": "corpus/contracts/BenchmarkTokens.sol",
+      "contract_name": "ContractGuardCompliantToken",
+      "deployment_kind": "compiled_benchmark",
+      "freeze_fn": "freeze",
+      "unfreeze_fn": "unfreeze",
+      "remediation_fn": "seizeFrozenFunds"
+    },
+    {
+      "id": "allowance-bypass-usd",
+      "name": "Allowance-Bypass Vulnerable Token (vABUSD)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24)",
+      "paradigm": "flawed_blacklist_missing_from",
+      "mainnet_address": null,
+      "source_file": "corpus/contracts/BenchmarkTokens.sol",
+      "contract_name": "AllowanceBypassToken",
+      "deployment_kind": "compiled_benchmark",
+      "freeze_fn": "blacklist",
+      "unfreeze_fn": "unBlacklist",
+      "remediation_fn": null
+    },
+    {
+      "id": "origin-flawed-token",
+      "name": "Origin-Check Vulnerable Token (vORIG)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24)",
+      "paradigm": "flawed_tx_origin_blacklist",
+      "mainnet_address": null,
+      "source_file": "corpus/contracts/BenchmarkTokens.sol",
+      "contract_name": "OriginOnlyBlacklistToken",
+      "deployment_kind": "compiled_benchmark",
+      "freeze_fn": "addBlackList",
+      "unfreeze_fn": "removeBlackList",
+      "remediation_fn": null
+    },
+    {
+      "id": "pause-only-token",
+      "name": "Global Pause-Only Token (mPAUSE)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24)",
+      "paradigm": "pause_only",
+      "mainnet_address": null,
+      "source_file": "corpus/contracts/BenchmarkTokens.sol",
+      "contract_name": "GlobalPauseOnlyToken",
+      "deployment_kind": "compiled_benchmark",
+      "freeze_fn": "pause",
+      "unfreeze_fn": "unpause",
+      "remediation_fn": null
+    },
+    {
+      "id": "plain-erc20-baseline",
+      "name": "Unregulated Plain ERC-20 (Control)",
+      "layer": "L3_CONTRACT",
+      "chain_env": "Ethereum EVM (Solc 0.8.24)",
+      "paradigm": "none",
+      "mainnet_address": null,
+      "source_file": "../multichain/Fixtures.sol",
+      "contract_name": "PlainToken",
+      "deployment_kind": "compiled_plain",
+      "freeze_fn": null,
+      "unfreeze_fn": null,
+      "remediation_fn": null
+    }
+  ],
+  "protocol_benchmarks": [
+    {
+      "id": "hkchain-l0-checktx",
+      "name": "HKChain CheckTx AnteHandler Gate",
+      "layer": "L0_ADMISSION",
+      "chain_env": "Cosmos SDK + CometBFT (HKChain)",
+      "paradigm": "mempool_admission_gate"
+    },
+    {
+      "id": "hkchain-l1-ordering",
+      "name": "HKChain PrepareProposal Priority Ordering",
+      "layer": "L1_ORDERING",
+      "chain_env": "CometBFT ABCI++ (HKChain)",
+      "paradigm": "consensus_update_preemption"
+    },
+    {
+      "id": "hkchain-l2-precompile",
+      "name": "HKChain EVM Travel-Rule Precompile",
+      "layer": "L2_PROTOCOL",
+      "chain_env": "Cosmos EVM Precompile (HKChain)",
+      "paradigm": "protocol_precompile_gate"
+    },
+    {
+      "id": "solana-l2-spl-freeze",
+      "name": "Solana SPL FreezeAuthority vs Token-2022 DefaultFrozen",
+      "layer": "L2_PROTOCOL",
+      "chain_env": "Solana Agave v2.2.20 Runtime",
+      "paradigm": "account_state_native_freeze"
+    },
+    {
+      "id": "xrpl-l2-trustline",
+      "name": "XRP Ledger Individual vs Deep Freeze",
+      "layer": "L2_PROTOCOL",
+      "chain_env": "XRPL rippled v3.3.0 Standalone",
+      "paradigm": "trustline_freeze_dual_mode"
+    },
+    {
+      "id": "crosschain-ibc-op-bridge",
+      "name": "ICS-20 IBC & OP Stack Bridge Voucher Screening",
+      "layer": "CROSS_CHAIN",
+      "chain_env": "Cosmos IBC + OP Labs Supersim L1/L2",
+      "paradigm": "cross_chain_voucher_policy"
+    }
+  ]
+}

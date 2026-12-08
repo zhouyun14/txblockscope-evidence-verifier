@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-12-02T15:01:37+00:00",
+  "algorithm": "SHA-256",
+  "files": {
+    "mainnet_freeze_dataset.json": "a2b19bf3284d9abe93e0d46e262e960756ace0b077f4813b0556f29c12527119",
+    "forensics_summary.json": "52f2bddb2effabfbd5859effdd43132630ae565f0e5729bc5c5033a558f62fd9"
+  }
+}
