@@ -1,2 +1,4 @@
 data/*.csv text eol=lf
 data/*.json text eol=lf
+data/*.jsonl text eol=lf
+txblockscope/forensics/data/*.json text eol=lf
