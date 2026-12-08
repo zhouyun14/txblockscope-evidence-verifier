@@ -1,0 +1,3299 @@
+{
+  "schema": 1,
+  "ordering": [
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "cosmos-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "evm-hkd",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "token",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 1,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 2,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "immediate",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 3,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 11
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 11
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 12
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 8
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 8
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "trex",
+      "policy": "issuer",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 9
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "operator",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 0
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "True",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 0,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 1,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 2,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 3,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 4,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 5,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    },
+    {
+      "entry": "trex",
+      "policy": "combined",
+      "target_first": "False",
+      "slot": 6,
+      "target_paid": 0,
+      "normal_paid": 3,
+      "wait_blocks_sum": 6
+    }
+  ],
+  "outage": [
+    {
+      "policy": "keep",
+      "unit": "HKD base unit",
+      "caps": [
+        0,
+        0
+      ],
+      "custody": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "net_target": 2500,
+      "net_clean": 2500,
+      "summary": {
+        "target_amount": 2500,
+        "normal_paid": 17,
+        "normal_attempts": 17,
+        "normal_wait_sum": 0,
+        "peak_held": 0,
+        "fees_ahkc": 70000000000000000
+      },
+      "payments": [
+        {
+          "ID": 10,
+          "Age": 1,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 11,
+          "Age": 1,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 20,
+          "Age": 2,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 21,
+          "Age": 2,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 30,
+          "Age": 3,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 31,
+          "Age": 3,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 40,
+          "Age": 4,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 41,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 42,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 43,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 44,
+          "Age": 4,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 45,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 50,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 51,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 52,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 53,
+          "Age": 5,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 54,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 55,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 60,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 61,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 62,
+          "Age": 6,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 63,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 64,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 65,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 70,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 71,
+          "Age": 7,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 72,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 73,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 74,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 75,
+          "Age": 7,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 80,
+          "Age": 8,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 81,
+          "Age": 8,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 90,
+          "Age": 9,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 91,
+          "Age": 9,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        }
+      ]
+    },
+    {
+      "policy": "pause3",
+      "unit": "HKD base unit",
+      "caps": [
+        0,
+        0
+      ],
+      "custody": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "net_target": 500,
+      "net_clean": 300,
+      "summary": {
+        "target_amount": 500,
+        "normal_paid": 3,
+        "normal_attempts": 17,
+        "normal_wait_sum": 0,
+        "peak_held": 0,
+        "fees_ahkc": 14000000000000000
+      },
+      "payments": [
+        {
+          "ID": 10,
+          "Age": 1,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 11,
+          "Age": 1,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 20,
+          "Age": 2,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 21,
+          "Age": 2,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 30,
+          "Age": 3,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 31,
+          "Age": 3,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 40,
+          "Age": 4,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 41,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 42,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 43,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 44,
+          "Age": 4,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 45,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 50,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 51,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 52,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 53,
+          "Age": 5,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 54,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 55,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 60,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 61,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 62,
+          "Age": 6,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 63,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 64,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 65,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 70,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 71,
+          "Age": 7,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 72,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 73,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 74,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 75,
+          "Age": 7,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 80,
+          "Age": 8,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 81,
+          "Age": 8,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 90,
+          "Age": 9,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "reject",
+          "Final": "reject"
+        },
+        {
+          "ID": 91,
+          "Age": 9,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "reject",
+          "Final": "reject"
+        }
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "unit": "HKD base unit",
+      "caps": [
+        300,
+        300
+      ],
+      "custody": [
+        0,
+        0,
+        0,
+        0,
+        700,
+        1500,
+        2300,
+        3300,
+        3700,
+        3900,
+        0
+      ],
+      "net_target": 500,
+      "net_clean": 2500,
+      "summary": {
+        "target_amount": 500,
+        "normal_paid": 17,
+        "normal_attempts": 17,
+        "normal_wait_sum": 285,
+        "peak_held": 3900,
+        "fees_ahkc": 140000000000000000
+      },
+      "payments": [
+        {
+          "ID": 10,
+          "Age": 1,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 11,
+          "Age": 1,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 20,
+          "Age": 2,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 21,
+          "Age": 2,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 30,
+          "Age": 3,
+          "Amount": 100,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 31,
+          "Age": 3,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "target",
+          "Decision": "pay",
+          "Final": "pay"
+        },
+        {
+          "ID": 40,
+          "Age": 4,
+          "Amount": 300,
+          "Wait": 0,
+          "To": "clean",
+          "Decision": "budget",
+          "Final": "budget"
+        },
+        {
+          "ID": 41,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 7,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 42,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 8,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 43,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 9,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 44,
+          "Age": 4,
+          "Amount": 300,
+          "Wait": 11,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 45,
+          "Age": 4,
+          "Amount": 100,
+          "Wait": 12,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 50,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 12,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 51,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 14,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 52,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 15,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 53,
+          "Age": 5,
+          "Amount": 300,
+          "Wait": 16,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 54,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 18,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 55,
+          "Age": 5,
+          "Amount": 100,
+          "Wait": 19,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 60,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 19,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 61,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 21,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 62,
+          "Age": 6,
+          "Amount": 300,
+          "Wait": 22,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 63,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 23,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 64,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 25,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 65,
+          "Age": 6,
+          "Amount": 100,
+          "Wait": 26,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 70,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 26,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 71,
+          "Age": 7,
+          "Amount": 300,
+          "Wait": 28,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 72,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 29,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 73,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 30,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 74,
+          "Age": 7,
+          "Amount": 100,
+          "Wait": 32,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 75,
+          "Age": 7,
+          "Amount": 300,
+          "Wait": 33,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 80,
+          "Age": 8,
+          "Amount": 300,
+          "Wait": 33,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 81,
+          "Age": 8,
+          "Amount": 100,
+          "Wait": 35,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        },
+        {
+          "ID": 90,
+          "Age": 9,
+          "Amount": 100,
+          "Wait": 35,
+          "To": "clean",
+          "Decision": "hold",
+          "Final": "released"
+        },
+        {
+          "ID": 91,
+          "Age": 9,
+          "Amount": 100,
+          "Wait": 36,
+          "To": "target",
+          "Decision": "hold",
+          "Final": "refunded"
+        }
+      ]
+    }
+  ],
+  "retry": [
+    {
+      "policy": "once",
+      "status": "needs-review",
+      "applied": 1,
+      "submissions": 1,
+      "fee_ahkc": 2000000000000000
+    },
+    {
+      "policy": "fixed",
+      "status": "needs-review",
+      "applied": 1,
+      "submissions": 5,
+      "fee_ahkc": 2000000000000000
+    },
+    {
+      "policy": "reconcile",
+      "status": "confirmed",
+      "applied": 1,
+      "submissions": 1,
+      "fee_ahkc": 2000000000000000
+    }
+  ],
+  "bridge": {
+    "IBC": [
+      {
+        "policy": "redemption",
+        "route": "direct-listed",
+        "listed_credit": 100,
+        "refund": 0,
+        "underlying_at_listed": 0
+      },
+      {
+        "policy": "redemption",
+        "route": "local-forward",
+        "listed_credit": 100,
+        "refund": 0,
+        "underlying_at_listed": 0
+      },
+      {
+        "policy": "receive",
+        "route": "direct-listed",
+        "listed_credit": 0,
+        "refund": 100,
+        "underlying_at_listed": 0
+      },
+      {
+        "policy": "receive",
+        "route": "local-forward",
+        "listed_credit": 100,
+        "refund": 0,
+        "underlying_at_listed": 0
+      },
+      {
+        "policy": "continuous",
+        "route": "direct-listed",
+        "listed_credit": 0,
+        "refund": 100,
+        "underlying_at_listed": 0
+      },
+      {
+        "policy": "continuous",
+        "route": "local-forward",
+        "listed_credit": 0,
+        "refund": 0,
+        "underlying_at_listed": 0
+      }
+    ],
+    "OP": [
+      {
+        "policy": "standard",
+        "route": "listed-delivery",
+        "outcome": "delivered",
+        "target_delta": 100,
+        "payer_delta": -100,
+        "escrow_delta": 100,
+        "supply_delta": 100
+      },
+      {
+        "policy": "standard",
+        "route": "local-transfer",
+        "outcome": null,
+        "target_delta": 10,
+        "payer_delta": 0,
+        "escrow_delta": 0,
+        "supply_delta": 0
+      },
+      {
+        "policy": "guard-mint",
+        "route": "listed-delivery",
+        "outcome": "relay-failed-escrow-retained",
+        "target_delta": 0,
+        "payer_delta": -100,
+        "escrow_delta": 100,
+        "supply_delta": 0
+      },
+      {
+        "policy": "guard-mint",
+        "route": "local-transfer",
+        "outcome": null,
+        "target_delta": 10,
+        "payer_delta": 0,
+        "escrow_delta": 0,
+        "supply_delta": 0
+      },
+      {
+        "policy": "guard-mint-and-transfer",
+        "route": "listed-delivery",
+        "outcome": "relay-failed-escrow-retained",
+        "target_delta": 0,
+        "payer_delta": -100,
+        "escrow_delta": 100,
+        "supply_delta": 0
+      },
+      {
+        "policy": "guard-mint-and-transfer",
+        "route": "local-transfer",
+        "outcome": null,
+        "target_delta": 0,
+        "payer_delta": 0,
+        "escrow_delta": 0,
+        "supply_delta": 0
+      }
+    ]
+  },
+  "cohort": [
+    {
+      "token": "USDT",
+      "windows": [
+        [
+          25080000,
+          25240000
+        ],
+        [
+          26260000,
+          26490000
+        ]
+      ],
+      "events": 93,
+      "pre_20_block_out_events": 6,
+      "pre_20_block_out_tx_count": 8,
+      "post_freeze_in_tx_count": 4885,
+      "post_freeze_in_amount_raw": 205608675801472,
+      "same_block_out_tx_count": 0,
+      "pre_out_raw": 445000281672480
+    },
+    {
+      "token": "USDC",
+      "windows": [
+        [
+          26260000,
+          26490000
+        ]
+      ],
+      "events": 63,
+      "pre_20_block_out_events": 3,
+      "pre_20_block_out_tx_count": 5,
+      "post_freeze_in_tx_count": 0,
+      "post_freeze_in_amount_raw": 0,
+      "same_block_out_tx_count": 0,
+      "pre_out_raw": 83564907688
+    },
+    {
+      "token": "PYUSD",
+      "windows": [
+        [
+          24295000,
+          24305000
+        ],
+        [
+          25800000,
+          26490000
+        ]
+      ],
+      "events": 36,
+      "pre_20_block_out_events": 0,
+      "pre_20_block_out_tx_count": 0,
+      "post_freeze_in_tx_count": 0,
+      "post_freeze_in_amount_raw": 0,
+      "same_block_out_tx_count": 0,
+      "pre_out_raw": 0
+    }
+  ],
+  "case": {
+    "block": 26302175,
+    "payment_index": 1,
+    "update_index": 188,
+    "amount_raw": 33005117139
+  },
+  "suite": [
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 4
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 4
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 3
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 3
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 1
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 7
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 1
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 7
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 8
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 2
+    },
+    {
+      "layer": "L3_CONTRACT",
+      "case_count": 1
+    },
+    {
+      "layer": "L0_ADMISSION",
+      "case_count": 2
+    },
+    {
+      "layer": "L1_ORDERING",
+      "case_count": 0
+    },
+    {
+      "layer": "L2_PROTOCOL",
+      "case_count": 1
+    },
+    {
+      "layer": "L2_PROTOCOL",
+      "case_count": 2
+    },
+    {
+      "layer": "L2_PROTOCOL",
+      "case_count": 1
+    },
+    {
+      "layer": "CROSS_CHAIN",
+      "case_count": 2
+    }
+  ]
+}

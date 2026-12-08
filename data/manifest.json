@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "files": {
+    "admission.csv": "1488c7894bb5e437ceff04680399e18d8ef4ccd7528054d9624da64c792c8c1b",
+    "observations.json": "31e9b83011c35a445ff1b71b4565cfcb19ffd766b3bd42d519fb642737620a61"
+  },
+  "sources": {
+    "admission": "results/ordering-transactions.jsonl",
+    "ordering": "results/paired-order.csv",
+    "outage": "results/adaptive-results.jsonl",
+    "outage_summary": "results/fallback-summary.csv",
+    "retry": "results/retry-summary.csv",
+    "ibc": "results/voucher-accounting.csv",
+    "op": "results/runs/recovery-ab40d897f2/multichain/supersim-bridge.jsonl",
+    "cohort": "txblockscope/forensics/data/forensics_summary.json",
+    "case": "usdc-order-receipts.json",
+    "suite": "results/runs/txblockscope-final/benchmark-matrix.csv"
+  }
+}
